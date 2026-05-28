@@ -35,7 +35,7 @@
   <circle cx="68" cy="24" r="7" class="dot-green"/>
 
   <!-- Terminal Prompt Title -->
-  <text x="96" y="28" font-family="'Fira Code', monospace" font-size="12" fill="#a6adc8">mak107-portfolio ~ fastfetch</text>
+  <text x="96" y="28" font-family="'Fira Code', monospace" font-size="12" fill="#a6adc8">mak107 ~ fastfetch</text>
 
   <!-- Left Side: İTÜ ASCII Art Logo -->
   <text x="25" y="68" class="ascii" xml:space="preserve">
@@ -77,7 +77,7 @@
     <tspan x="490" dy="22"><tspan fill="#f9e2af" font-weight="bold">Course      </tspan><tspan fill="#cdd6f4">: MAK 107 — Technical Drawing</tspan></tspan>
     <tspan x="490" dy="20"><tspan fill="#f9e2af" font-weight="bold">Faculty     </tspan><tspan fill="#cdd6f4">: Mechanical Engineering, Gümüşsuyu</tspan></tspan>
     <tspan x="490" dy="20"><tspan fill="#f9e2af" font-weight="bold">Student ID  </tspan><tspan fill="#cdd6f4">: 030240912</tspan></tspan>
-    <tspan x="490" dy="20"><tspan fill="#f9e2af" font-weight="bold">Semester    </tspan><tspan fill="#cdd6f4">: Fall 2025 (3rd Semester)</tspan></tspan>
+    <tspan x="490" dy="20"><tspan fill="#f9e2af" font-weight="bold">Semester    </tspan><tspan fill="#cdd6f4">: Fall 2025 (1st Semester)</tspan></tspan>
     <tspan x="490" dy="20"><tspan fill="#f9e2af" font-weight="bold">Medium      </tspan><tspan fill="#cdd6f4">: Pencil on A3/A2 (hand-drawn only)</tspan></tspan>
     <tspan x="490" dy="20"><tspan fill="#f9e2af" font-weight="bold">Environment </tspan><tspan fill="#cdd6f4">: T-square, triangles, compass, rulers</tspan></tspan>
     <tspan x="490" dy="20"><tspan fill="#f9e2af" font-weight="bold">Standards   </tspan><tspan fill="#cdd6f4">: ISO 128, ISO 129, TS 5-6-7-8</tspan></tspan>
