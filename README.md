@@ -4,12 +4,12 @@
 
 Complete archive of **24 hand-drawn engineering sheets** produced during **MAK 107 — Technical Drawing** at **Istanbul Technical University (İTÜ)**, Faculty of Mechanical Engineering, Fall 2025.
 
-Every drawing in this repository was produced **entirely by hand** — pencil on A3/A2 paper, using T-squares, triangles, compasses, and technical ruling pens — under strict faculty grading standards aligned with **ISO 128**, **ISO 129**, and **Turkish Standards (TS)**.
+Every drawing in this repository was produced **entirely by hand** — pencil on A3/A2 paper, using T-squares, set squares, compasses, and mechanical pencils — under strict faculty grading standards aligned with **ISO 128**, **ISO 129**, and **Turkish Standards (TS)**.
 
 > **⚡ Speed of Execution:**
 > - **Assignment 1** (Technical Text Drawing) — completed in **1 week**, deadline was 2 weeks.
 > - **Assignment 2** (Safety Valve Assembly) — completed in **6 days** (Nov 1–6), deadline was **13 weeks** (entire semester).
-> Both assignments were finished earlier than any other student in the faculty.
+> Both assignments were finished earlier than any other student in the whole faculty.
 
 ---
 
@@ -88,7 +88,7 @@ mak107/
 
 Each session lasted **3–5 hours**. The instructor presented a technical drawing problem on the board, and students reproduced it with full dimensioning, sectional views, and proper line conventions on A3 paper.
 
-> **Note:** Grades are marked directly on the scanned sheets in red by the instructor. Some early drawings received lower marks — this is intentional. The progression from penalized sheets to high-scoring executions demonstrates the closed-loop improvement process under İTÜ's strict grading standards.
+> **Note:** Grades are marked directly on the scanned sheets in red by the instructor. Some early drawings received lower marks — this is natural as it was my firs-time seeing technical drawings. The progression from penalized sheets to high-scoring executions demonstrates the improvement process under İTÜ's strict grading standards.
 
 | Week | Date | Preview | PDF |
 |:---:|:---:|:---:|:---|
@@ -123,11 +123,11 @@ These drawings were completed **outside of class hours**, purely on personal ini
 | **Course Title** | Technical Drawing (Teknik Resim) |
 | **University** | Istanbul Technical University (İTÜ) |
 | **Faculty** | Mechanical Engineering Faculty, Gümüşsuyu Campus |
-| **Semester** | Fall 2025 (3rd Semester) |
-| **Credits** | 4 (2+2+0) |
+| **Semester** | Fall 2025 (1st Semester) |
+| **Credits** | 2.5 (ECTS - 4) |
 | **Drawing Standard** | ISO 128, ISO 129, TS 5-6-7-8 |
 | **Medium** | Pencil on A3/A2 — hand-drawn only |
-| **Tools** | T-square, set squares (30°/60°, 45°), compass, French curves, technical ruling pens |
+| **Tools** | T-square, set squares (30°/60°, 45°), compass, 1-36 mm circles template, mechanical pencils (0.35 mm / 0.50 mm) |
 
 📄 [Full course catalogue (PDF)](reference/course-catalogue_MAK107_ITU.pdf)
 
