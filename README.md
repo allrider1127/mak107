@@ -88,7 +88,7 @@ mak107/
 
 Each session lasted **3–5 hours**. The instructor presented a technical drawing problem on the board, and students reproduced it with full dimensioning, sectional views, and proper line conventions on A3 paper.
 
-> **Note:** Grades are marked directly on the scanned sheets in red by the instructor. Some early drawings received lower marks — this is natural as it was my firs-time seeing technical drawings. The progression from penalized sheets to high-scoring executions demonstrates the improvement process under İTÜ's strict grading standards.
+> **Note:** Grades are marked directly on the scanned sheets in red by the instructor. Some early drawings received lower marks — this is natural as it was my first-time seeing technical drawings. The progression from penalized sheets to high-scoring executions demonstrates the improvement process under İTÜ's strict grading standards.
 
 | Week | Date | Preview | PDF |
 |:---:|:---:|:---:|:---|
