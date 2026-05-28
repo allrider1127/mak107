@@ -66,9 +66,8 @@ mak107/
 </p>
 </details>
 
-**Reference documents:**
+**Reference document:**
 - [`assignment-brief_valve-assembly.pdf`](assignment-2_safety-valve-assembly/assignment-brief_valve-assembly.pdf) — 3-page instructor assignment brief
-- [`reference_safety-valve-catalogue.pdf`](assignment-2_safety-valve-assembly/reference_safety-valve-catalogue.pdf) — PIK industrial valve catalogue (source geometry)
 
 ---
 
